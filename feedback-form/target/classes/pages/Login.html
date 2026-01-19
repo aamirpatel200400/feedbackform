@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LoginPage</title>
+  <script>
+    let username=document.getElementById("username-box");
+    let password=document.getElementById("password-box");
+
+    let data={
+      username,
+      password
+    };
+
+    fetch("http://localhost:8080/login")
+  </script>
+</head>
+<body>
+<div>
+  Username: <input type="text" id="username-box" placeholder="Enter Username"><br/>
+  Password: <input type="password" id="password-box" placeholder="Enter Password"><br/>
+  <button id="submit button" onclick="LoginUser()">Login</button>
+  don't have an account? <a href="http://localhost:8080/register">Sign Up!</a>
+</div>
+</body>
+</html>
